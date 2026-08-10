@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Tittle of page -->
+    <title>CRUDS System</title>
+    <!-- Page Icon -->
+    <link rel="icon" href="./assets/logo.ico">
+    <!-- Normalize -->
+    <link rel="stylesheet" href="CSS/normalize.css">
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <!-- Main style.css -->
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="./assets/logo.png" alt="Page-Logo">
+                <h1>abady</h1>
+            </div>
+        </div>
+    </header>
+    <!-- Head Page -->
+    <div class="head">
+        <div class="container">
+            <h1>Product Management</h1>
+            <p>Create , Read , Update , Delete , Search</p>
+        </div>
+    </div>
+    <!-- Tool Bar -->
+    <div class="toolbar">
+        <div class="container">
+            <div class="search">
+                <label><i class="fa-solid fa-ligth fa-search"></i></label>
+                <input type="text" id="search" placeholder="Enter Name Product">
+
+            </div>
+            <div class="add-product">
+                <button id="addProduct">Add Product</button>
+            </div>
+        </div>
+    </div>
+    <!-- Category -->
+    <div class="category">
+        <div class="container">
+        </div>
+    </div>
+    <!-- Table -->
+    <div class="table">
+        <div class="container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>Count</th>
+                        <th>Price</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <!-- Add Product Div -->
+    <div class="addProductDiv actine">
+    </div>
+    <!-- Edit Product Div -->
+    <div class="editProductDiv">
+    </div>
+    <!-- Delete Product Div -->
+    <div class="delProductDiv">
+    </div>
+    <!-- Product Details Div -->
+    <div class="productDetailsDiv">
+    </div>
+    <script src="./main.js"></script>
+</body>
+
+</html>
